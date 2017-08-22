@@ -1,0 +1,1 @@
+- React's diff algorithm [원문](https://calendar.perfplanet.com/2013/diff/) [ko](http://nillk.tistory.com/27)
