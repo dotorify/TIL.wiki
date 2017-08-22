@@ -1,1 +1,2 @@
-- React's diff algorithm [원문](https://calendar.perfplanet.com/2013/diff/) [ko](http://nillk.tistory.com/27)
+- React's diff algorithm [원문](https://calendar.perfplanet.com/2013/diff/) [한국어](http://nillk.tistory.com/27)
+  - React팀의 Christopher Chedeau가 기고한 diffing 알고리즘
